@@ -5,6 +5,11 @@ import cookieParser from "cookie-parser";
 import authRoutes from "./routes/authRotues.js";
 import bookingRoutes from "./routes/bookingRoutes.js";
 
+
+// ---Important Note---
+// This application is made with an assumption that the accepted hours are 8am to 8pm and
+//  according the first half, second half and custom timings database logic has ben established.
+
 dotenv.config();
 const app = express();
 
